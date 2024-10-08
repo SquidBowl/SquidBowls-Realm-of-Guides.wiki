@@ -1,4 +1,5 @@
 # GalleryState.hx setup guide
+Install the class and other files [here](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/tree/main/classes/gallery) (76kb)
 
 Welcome to using the ``GalleryState.hx`` (Commonly known as a "Class").
 Assuming you're a newbie at Haxe, here's a step-by-step guide on how to set this baby up.
