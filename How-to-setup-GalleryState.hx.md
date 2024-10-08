@@ -26,6 +26,8 @@ if (FlxG.keys.justPressed.O) {
 ```
 
 5. Now compile, and press "O" in the main menu. You should now have your gallery open.
+_____________________________________
+Example
 
 This is an example image for what can be done if you change up the assets inside.
 ![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/galleryguide/example%20image.jpg)
