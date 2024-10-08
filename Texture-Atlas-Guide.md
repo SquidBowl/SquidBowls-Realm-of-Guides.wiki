@@ -6,29 +6,29 @@ After you've animated all your sprites in Adobe Animate and made symbols out of 
 
 You want to do something like this.
 
-![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/animationsymbol%20example.gif)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/animationsymbol%20example.gif)
 
-![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/lineupexample.png)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/lineupexample.png)
 
 After you’ve put your animations into 1 symbol like the image/above, usually by putting symbols into one symbol and making each animation have its respective frames before moving to the next, make the frames all into 1 symbol. You can now right-click the export symbol we just made, and export as a Texture Atlas.
 
-![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/all1symbol.png)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/all1symbol.png)
 
 After clicking the button prompted above, it'll open the menu below. You’ll need to set an export path, which is where a folder named after the FLA by default will be exported. In this example the FLA is named "Ruby", meaning by default the folder name will be "Ruby"; The names of the files inside the folder aren't important.
 
-![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/exportmenu.png)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/exportmenu.png)
 
-Open the folder and look inside. Inside should be 2 .json files, the important one being “Animation.json”, the other one (spritemap1.json) is necessary too but not usually needed to be opened unless you have a pathing issue with the image attached which shouldn't happen unless you manually break something past this point in the guide. The image provided down below is outdated and won't update for some reason, give me a bit. Your exported preview in adobe should match the exported file.
+Open the folder and look inside. Inside should be 2 .json files, the important one being “Animation.json”, the other one (spritemap1.json) is necessary too but not usually needed to be opened unless you have a pathing issue with the image attached which shouldn't happen unless you manually break something past this point in the guide.
 
 ![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/insidefolder.png)
 
 Open “Animation.json” in Notepad or whatever program you use to read .json files, and look for a line like the one below. This is titled “Export/idle” because that is where the symbol is located in the FLA file. Which is the name of the symbol inside of that combined symbol (which I titled "thisisall1symbol") we made earlier. In my case, we will be copying the SN's name inside the quotation marks and red box.
 
-![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/insidejson.png)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/insidefolder.png)
 
 When I copied the SN inside the Animations.json, I then pasted it into the “Animation Symbol Name/Tag”, and added/updated the animation. 
 
-![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/charactereditor.png)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/charactereditor.png)
 
 _____________________________________
 ## Pro's & Cons
