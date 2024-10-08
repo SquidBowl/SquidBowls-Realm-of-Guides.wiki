@@ -20,11 +20,11 @@ After clicking the button prompted above, it'll open the menu below. You’ll ne
 
 Open the folder and look inside. Inside should be 2 .json files, the important one being “Animation.json”, the other one (spritemap1.json) is necessary too but not usually needed to be opened unless you have a pathing issue with the image attached which shouldn't happen unless you manually break something past this point in the guide.
 
-![](https://github.com/SquidBowl/FNF-Texture-Atlas-Guide/blob/main/images/insidefolder.png)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/insidefolder.png)
 
 Open “Animation.json” in Notepad or whatever program you use to read .json files, and look for a line like the one below. This is titled “Export/idle” because that is where the symbol is located in the FLA file. Which is the name of the symbol inside of that combined symbol (which I titled "thisisall1symbol") we made earlier. In my case, we will be copying the SN's name inside the quotation marks and red box.
 
-![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/insidefolder.png)
+![](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/blob/main/images/atlasguide/insidejson.png)
 
 When I copied the SN inside the Animations.json, I then pasted it into the “Animation Symbol Name/Tag”, and added/updated the animation. 
 
