@@ -1,20 +1,22 @@
-I demand that if you use the following in your projects in any way, whether it be edited or default versions, that you credit me by linking back to my
-GameBanana page. If you don't comply, your mod will be taken down. No exceptions.
+# Licensing / Credit Rules  
 
-Not crediting like previously mentioned will result in a report and takedown on your mod. I don't tolerate people taking my work and slapping
-their name on it, and I wouldn't think you would either. I am a kind and generous developer who wishes to make people happy, and by sabotaging that, it
-stops me from doing so and publishing more awesome things for you to enjoy. I do this all out of the kindness of my heart and earn nothing from it.
+If you use anything from this repo in your projects, whether in its original form or edited, you **must credit me** by linking back to my [GameBanana page](https://gamebanana.com/tools/13883).  
 
-**HOWEVER, if you wish to support me my Kofi is available!**
-https://ko-fi.com/squidbowl
+If you don’t give credit, I will file a report and your mod will be taken down. Please respect this. Nobody likes having their work stolen, and I’m sure you wouldn’t either.  
 
-## [GalleryState.hx](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/wiki/How-to-setup-GalleryState.hx)
-- This was made by me & Sword352, however, as long as you credit me and link back to the [page](https://gamebanana.com/tools/13883), you're good.
-- You still have to credit me the same way as above if you edit my Gallery (adding or removing UI, whatever it may be).
+I share these resources because I enjoy creating and helping others. I don’t get paid for this, and I do it to make cool things available for the community. All I ask in return is proper credit.  
 
-## [CodeState.hx](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/wiki/How-to-setup-CodeState.hx)
-- This was made by me, with the assets acting as a placeholder, but supplied by [Hotline 024](https://gamebanana.com/mods/373298)
-- You still have to credit me the same way as the gallery even if you edit/alter it (adding or removing UI, whatever it may be).
+If you’d like to support me beyond that, you can do so on [Ko-fi](https://ko-fi.com/squidbowl).  
 
-## For everything else
-Things such as my texture atlas guide don't require credit. I didn't make the code, I just taught how to use it. 
+---
+
+## [GalleryState.hx](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/wiki/How-to-setup-GalleryState.hx)  
+- Created by me and **Sword352**.  
+- As long as you credit me and link to my [GameBanana page](https://gamebanana.com/tools/13883), you are free to use or modify it (including UI edits).  
+
+## [CodeState.hx](https://github.com/SquidBowl/SquidBowls-Realm-of-Guides/wiki/How-to-setup-CodeState.hx)  
+- Created by me, with placeholder assets supplied by [Hotline 024](https://gamebanana.com/mods/373298).  
+- Same rule as above: credit me with a link to my [GameBanana page](https://gamebanana.com/tools/13883), even if you edit or alter it.  
+
+## Everything Else  
+For things like my texture atlas guide, credit is not required. I did not create the original code there, I only explained how to use it.  
